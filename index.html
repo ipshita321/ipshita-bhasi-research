@@ -43,6 +43,10 @@ box-shadow:0 28px 65px rgba(10,23,38,.18),inset -28px -35px 50px rgba(0,0,0,.2)}
 .globe:after{inset:25% 8%;transform:rotate(35deg)}
 .orbit{position:absolute;width:470px;height:180px;border:1px solid rgba(31,111,159,.22);border-radius:50%;transform:rotate(-23deg)}
 .hero-note{position:absolute;bottom:16px;right:0;color:var(--muted);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase}
+.portrait-frame{width:min(390px,82vw);height:490px;overflow:hidden;border-radius:180px 180px 24px 24px;border:9px solid rgba(255,255,255,.8);box-shadow:0 28px 65px rgba(10,23,38,.18);background:#dce8ec}
+.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block}
+@media(max-width:900px){.portrait-frame{height:420px;width:min(340px,82vw)}}
+
 section{padding:100px 0}.section-head{max-width:760px;margin-bottom:42px}.section-head p{color:var(--muted)}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
 .lead{font-size:1.05rem;color:#334556}.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
@@ -64,7 +68,7 @@ footer{background:#07131f;color:#aab9c5;padding:32px 0}.foot{display:flex;justif
 <header><div class="wrap"><nav>
 <a class="brand" href="#home">Ipshita <span>Bhasi</span></a>
 <div class="navlinks">
-<a href="#about">About</a><a href="#research">Research</a><a href="#methods">Methods</a><a href="#publications">Publications</a><a href="#cv">CV</a><a href="#contact">Contact</a>
+<a href="#about">About</a><a href="#research">Research</a><a href="#methods">Methods</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#cv">CV</a><a href="#contact">Contact</a>
 </div>
 <button class="menu" aria-label="Menu" onclick="toggleMenu()">☰</button>
 </nav></div></header>
@@ -80,7 +84,7 @@ footer{background:#07131f;color:#aab9c5;padding:32px 0}.foot{display:flex;justif
 <a class="btn" href="#cv">Professional CV</a>
 </div>
 </div>
-<div class="hero-visual" aria-hidden="true"><div class="orbit"></div><div class="globe"></div><div class="hero-note">Dynamics • Thermodynamics • Ocean</div></div>
+<div class="hero-visual"><div class="portrait-frame"><img src="assets/ipshita-bhasi.webp" alt="Portrait of Ipshita Bhasi"></div><div class="hero-note">Atmospheric Science • Research Portfolio</div></div>
 </div></section>
 
 <section id="about"><div class="wrap">
@@ -123,15 +127,31 @@ footer{background:#07131f;color:#aab9c5;padding:32px 0}.foot{display:flex;justif
 
 <section id="publications"><div class="wrap">
 <div class="section-head"><div class="kicker">Publications</div><h2>Selected research output.</h2><p>Publication records will be added here with complete author lists, journal details and DOI links once the final citation metadata is supplied.</p></div>
-<div class="panel">
-<h3>Publication list being updated</h3>
-<p style="color:var(--muted);margin-top:8px">This section will display verified publications with complete citation details and DOI links. No unverified or illustrative publication records are listed.</p>
+<div class="pub-list">
+<article class="pub"><div class="pub-year">2026</div><div><h3>A study on the evolutionary dynamics of North Indian Ocean tropical cyclones with varying lifespans</h3><p>Bhasi, I. and Panda, J. (2026). <em>Theoretical and Applied Climatology</em>, 157(10), Article 689, 1–27. <a href="https://doi.org/10.1007/s00704-026-06629-6" target="_blank" rel="noopener">https://doi.org/10.1007/s00704-026-06629-6</a></p></div></article>
+<article class="pub"><div class="pub-year">2027</div><div><h3>A study on aerosol re-distribution and impacts on intensity, structure, and rainfall during selected Bay of Bengal tropical cyclones</h3><p>Sarkar, A., Panda, J., Bhasi, I. and Islam, S. (2027). <strong>Under review.</strong></p></div></article>
+<article class="pub"><div class="pub-year">2027</div><div><h3>Unravelling distinctive dynamic and thermodynamic features of Arabian Sea tropical cyclones through numerical simulations</h3><p>Bhasi, I., Panda, J., Routray, A., Kumar, S. and Tom, G. (2027). <strong>Under review.</strong></p></div></article>
+<article class="pub"><div class="pub-year">2025</div><div><h3>Dynamic and thermodynamic characteristics of the Bay of Bengal cyclones during 2001–20 and impact of scatterometer winds through composite analysis</h3><p>Bhasi, I., Panda, J., Kumar, S., Paul, D. and Routray, A. (2025). <em>Dynamics of Atmospheres and Oceans</em>, 101564. <a href="https://doi.org/10.1016/j.dynatmoce.2025.101564" target="_blank" rel="noopener">DOI</a></p></div></article>
+<article class="pub"><div class="pub-year">2025</div><div><h3>Assessing IOD, ENSO, and MJO effects in governing the cyclonic disturbances contributed rainfall variability over India during 1980–2021</h3><p>Panda, J., Tom, G., Singh, K., Paul, D. and Bhasi, I. (2025). <em>Journal of Earth System Science</em>, 134(4), 231. <a href="https://doi.org/10.1007/s12040-025-02689-w" target="_blank" rel="noopener">DOI</a></p></div></article>
+<article class="pub"><div class="pub-year">2025</div><div><h3>A numerical modeling study on highly intensified tropical cyclones of North Indian Ocean using MPAS-A</h3><p>Paul, D., Panda, J., Bhasi, I. and Routray, A. (2025). <em>Natural Hazards</em>, 1–29. <a href="https://doi.org/10.1007/s11069-025-07392-z" target="_blank" rel="noopener">DOI</a></p></div></article>
+<article class="pub"><div class="pub-year">2025</div><div><h3>Severe storms in changing climate scenario with a distinctive emphasis on South Asia and India</h3><p>Panda, J., Paul, D., Sarkar, A., Mukherjee, A., Bhasi, I. et al. (2025). In <em>Severe Storms: Anatomy, Early Warning Systems and Aftermath in Changing Climate Scenarios</em>, 563–606. Springer Nature Singapore. <a href="https://doi.org/10.1007/978-981-97-7075-5_22" target="_blank" rel="noopener">DOI</a></p></div></article>
+<article class="pub"><div class="pub-year">2025</div><div><h3>Natural hazards in the coastal zones of India, associated vulnerability and risk assessment</h3><p>Panda, J., Tom, G., Mukherjee, A., Bhasi, I. and Roy, D. (2025). In <em>Monitoring Coastal Marine Ecosystems under Climate Change</em>. Springer Nature. <strong>Accepted for publication.</strong></p></div></article>
+<article class="pub"><div class="pub-year">2024</div><div><h3>A study on radial characteristics of North Indian Ocean tropical cyclones and associated energy indices through numerical modeling</h3><p>Kumar, S., Panda, J., Paul, D. and Bhasi, I. (2024). <em>Atmospheric Research</em>, 309, 107587. <a href="https://doi.org/10.1016/j.atmosres.2024.107587" target="_blank" rel="noopener">DOI</a></p></div></article>
+<article class="pub"><div class="pub-year">2026</div><div><h3>A quantitative analysis of the compound hazards over Indian region due to co-occurring rainfall and wind during landfalling cyclones</h3><p>Tom, G., Panda, J., Bhasi, I., Roy, D. and Mukherjee, A. (2026). <strong>Under review.</strong></p></div></article>
 </div>
+<div class="notice">Journal articles and book chapters are listed alongside manuscripts under review and accepted work, with their status identified separately.</div>
 </div></section>
 
-<section id="cv"><div class="wrap">
+<section id="education"><div class="wrap">
+<div class="section-head"><div class="kicker">Academic background</div><h2>Education & training.</h2><p>Academic qualifications supporting research across atmospheric science, space science and physics.</p></div>
+<div class="timeline">
+<div class="titem"><div class="mini">Present</div><h3>PhD / Doctoral Research</h3><p>National Institute of Technology Rourkela · Pre-Ph.D. synopsis completed</p></div>
+<div class="titem"><div class="mini">2021</div><h3>M.Tech. Atmospheric Science</h3><p>Cochin University of Science and Technology</p></div>
+<div class="titem"><div class="mini">2018</div><h3>M.Sc. Space Science and Technology</h3><p>St. Albert’s College, Mahatma Gandhi University</p></div>
+<div class="titem"><div class="mini">2016</div><h3>B.Sc. Physics</h3><p>University of Delhi</p></div>
+</div></div></section><section id="cv"><div class="wrap">
 <div class="profile-grid">
-<div><div class="kicker">Professional CV</div><h2>A compact research profile.</h2><p style="color:var(--muted);margin:18px 0 25px">The homepage presents the research identity first; the downloadable CV can carry the full education, appointments, publications, presentations and service record.</p><div class="actions"><a class="btn primary" href="mailto:ipshitabhasi@gmail.com?subject=Request%20for%20CV">Request CV by email</a><a class="btn" href="#contact">Contact</a></div></div>
+<div><div class="kicker">Professional CV</div><h2>A compact research profile.</h2><p style="color:var(--muted);margin:18px 0 25px">The homepage presents the research identity first; the downloadable CV can carry the full education, appointments, publications, presentations and service record.</p><div class="actions"><a class="btn primary" href="Ipshita_Bhasi_CV_V1.pdf" target="_blank" rel="noopener">Download full CV (PDF)</a><a class="btn" href="#contact">Contact</a></div></div>
 <div class="cvbox"><h3>Research snapshot</h3><ul>
 <li><strong>Field:</strong> Atmospheric & Ocean Sciences</li>
 <li><strong>Core problem:</strong> Tropical cyclone behaviour in the North Indian Ocean</li>
