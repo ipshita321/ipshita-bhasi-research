@@ -1,182 +1,52 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ipshita Bhasi | Research Portfolio</title>
-<meta name="description" content="Research portfolio focused on tropical cyclones in the North Indian Ocean, atmospheric dynamics, steering, intensification, recurvature, ocean response, and numerical modelling.">
+<meta name="description" content="Research portfolio of Ipshita Bhasi, atmospheric science researcher studying tropical cyclones, climate variability and atmosphere-ocean interactions.">
 <style>
-:root{
-  --navy:#0a1726; --navy2:#10263c; --blue:#1f6f9f; --cyan:#4aa8c7;
-  --ice:#edf5f8; --paper:#f8fafb; --white:#fff; --ink:#132232; --muted:#617284;
-  --line:#d9e3e9; --gold:#b7832f; --max:1180px; --radius:18px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
-a{text-decoration:none;color:inherit}
-.wrap{width:min(var(--max),calc(100% - 42px));margin:0 auto}
-header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(248,250,251,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(217,227,233,.8)}
-nav{height:72px;display:flex;align-items:center;justify-content:space-between}
-.brand{font-weight:800;letter-spacing:-.03em}.brand span{color:var(--blue)}
-.navlinks{display:flex;gap:24px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:var(--blue)}
-.menu{display:none;border:0;background:none;font-size:1.4rem;color:var(--ink)}
-.hero{min-height:100vh;padding:135px 0 90px;background:
-  radial-gradient(circle at 80% 18%,rgba(31,111,159,.20),transparent 27%),
-  linear-gradient(180deg,#f8fafb 0%,#eaf3f7 100%);display:grid;align-items:center}
-.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:70px;align-items:center}
-.kicker{text-transform:uppercase;letter-spacing:.16em;color:var(--blue);font-weight:800;font-size:.74rem;margin-bottom:18px}
-h1,h2,h3{line-height:1.12} h1{font-family:Georgia,serif;font-weight:600;font-size:clamp(3rem,6.5vw,5.8rem);letter-spacing:-.055em;max-width:850px}
-h2{font-family:Georgia,serif;font-size:clamp(2rem,4.2vw,3.3rem);letter-spacing:-.035em;margin-bottom:18px}
-h3{font-size:1.14rem}.hero-copy{max-width:730px;color:var(--muted);font-size:1.08rem;margin:27px 0 24px}
-.actions{display:flex;gap:11px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border-radius:10px;border:1px solid var(--line);font-weight:700;font-size:.92rem;transition:.2s}
-.btn:hover{transform:translateY(-1px)}.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}.btn.primary:hover{background:#165878}
-.hero-visual{position:relative;min-height:460px;display:grid;place-items:center}
-.globe{width:min(390px,78vw);aspect-ratio:1;border-radius:50%;position:relative;
-background:
-radial-gradient(circle at 35% 28%,rgba(255,255,255,.86),transparent 9%),
-radial-gradient(circle at 65% 58%,rgba(255,255,255,.18),transparent 12%),
-repeating-linear-gradient(150deg,rgba(255,255,255,.10) 0 2px,transparent 2px 18px),
-radial-gradient(circle at 48% 48%,#78b4c9 0 22%,#397d9e 23% 42%,#164968 43% 62%,#0b2337 63% 100%);
-box-shadow:0 28px 65px rgba(10,23,38,.18),inset -28px -35px 50px rgba(0,0,0,.2)}
-.globe:before,.globe:after{content:"";position:absolute;inset:8%;border:1px solid rgba(255,255,255,.16);border-radius:50%}
-.globe:after{inset:25% 8%;transform:rotate(35deg)}
-.orbit{position:absolute;width:470px;height:180px;border:1px solid rgba(31,111,159,.22);border-radius:50%;transform:rotate(-23deg)}
-.hero-note{position:absolute;bottom:16px;right:0;color:var(--muted);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase}
-.portrait-frame{width:min(390px,82vw);height:490px;overflow:hidden;border-radius:180px 180px 24px 24px;border:9px solid rgba(255,255,255,.8);box-shadow:0 28px 65px rgba(10,23,38,.18);background:#dce8ec}
-.portrait-frame img{width:100%;height:100%;object-fit:cover;object-position:center 38%;display:block}
-@media(max-width:900px){.portrait-frame{height:420px;width:min(340px,82vw)}}
-
-section{padding:100px 0}.section-head{max-width:760px;margin-bottom:42px}.section-head p{color:var(--muted)}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
-.lead{font-size:1.05rem;color:#334556}.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
-.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:19px}.stat strong{display:block;font-size:1.35rem;color:var(--blue)}.stat span{color:var(--muted);font-size:.82rem}
-.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:0 12px 30px rgba(10,23,38,.04)}
-.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.tag{padding:5px 9px;border-radius:999px;background:#e9f3f7;color:#195a78;font-size:.73rem;font-weight:700}
-.dark{background:var(--navy);color:#fff}.dark .section-head p{color:#bdccd7}.dark .panel{background:var(--navy2);border-color:#244359;box-shadow:none}.dark .tag{background:#1e4258;color:#cbe8f2}
-.research-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.research-card{min-height:260px}.index{color:#d1a45c;font-weight:800;font-size:.75rem;letter-spacing:.12em}.research-card h3{margin:12px 0}.research-card p{color:var(--muted);font-size:.92rem}.dark .research-card p{color:#bac9d4}
-.workflow{display:grid;grid-template-columns:1.2fr .8fr;gap:55px}.timeline{border-left:2px solid var(--line);padding-left:26px;display:grid;gap:28px}.titem{position:relative}.titem:before{content:"";position:absolute;width:10px;height:10px;border-radius:50%;background:var(--blue);left:-33px;top:7px}.titem .mini{color:var(--blue);font-size:.77rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.titem p{color:var(--muted);margin-top:4px}
-.pub-list{display:grid;gap:12px}.pub{display:grid;grid-template-columns:74px 1fr;gap:18px;padding:20px 22px;background:#fff;border:1px solid var(--line);border-radius:14px}.pub-year{color:var(--blue);font-weight:800}.pub p{color:var(--muted);font-size:.88rem;margin-top:5px}.notice{background:#fff8ea;border:1px solid #ecd9ab;color:#6f572b;border-radius:12px;padding:13px 15px;font-size:.88rem;margin-top:15px}
-.profile-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:45px}.cvbox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:25px}.cvbox ul{list-style:none;display:grid;gap:11px;margin-top:15px}.cvbox li{color:var(--muted)}.cvbox strong{color:var(--ink)}
-.contact{background:#eaf3f7}.contact-grid{display:grid;grid-template-columns:1fr auto;gap:35px;align-items:end}.socials{display:flex;gap:9px;flex-wrap:wrap}
-footer{background:#07131f;color:#aab9c5;padding:32px 0}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:.84rem}
-@media(max-width:900px){.navlinks{display:none}.menu{display:block}.hero-grid,.about-grid,.workflow,.profile-grid,.contact-grid{grid-template-columns:1fr}.hero-visual{min-height:340px}.research-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:600px){.wrap{width:min(var(--max),calc(100% - 28px))}section{padding:76px 0}.research-grid,.stat-grid{grid-template-columns:1fr}.pub{grid-template-columns:1fr;gap:4px}h1{font-size:3rem}.orbit{width:320px;height:140px}}
-</style>
-</head>
+:root{--navy:#0b1d2d;--blue:#176b91;--cyan:#dceef4;--ink:#172a3a;--muted:#617384;--paper:#f7fafb;--line:#dce6eb;--gold:#b8873b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,Arial,sans-serif}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;font-size:1.15rem;color:var(--navy)}.brand span{color:var(--blue)}.links{display:flex;gap:20px;font-size:.9rem}.links a{color:var(--muted)}
+.hero{background:linear-gradient(135deg,#f7fafb,#e6f1f5);padding:75px 0}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:50px;align-items:center}.eyebrow{font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--blue);font-weight:800}h1,h2{font-family:Georgia,serif;line-height:1.12;color:var(--navy)}h1{font-size:clamp(2.7rem,6vw,5rem);letter-spacing:-.04em;margin:18px 0}h2{font-size:clamp(2rem,4vw,3rem);margin:8px 0 15px}h3{line-height:1.25;color:var(--navy)}.intro{font-size:1.08rem;color:var(--muted);max-width:690px}.portrait{width:min(350px,100%);height:440px;object-fit:cover;object-position:center 38%;border:9px solid white;border-radius:180px 180px 22px 22px;box-shadow:0 20px 55px #0b1d2d25;display:block;margin:auto}
+.btn{display:inline-block;background:var(--blue);color:white;padding:11px 17px;border-radius:8px;font-weight:700;margin:8px 8px 0 0}.btn.alt{background:white;color:var(--blue);border:1px solid var(--line)}
+section{padding:76px 0}.sub{color:var(--muted);max-width:760px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.card{background:white;border:1px solid var(--line);border-radius:14px;padding:22px}.card p,.pub p{color:var(--muted);font-size:.93rem}.dark{background:var(--navy);color:white}.dark h2,.dark h3{color:white}.dark .sub{color:#c3d0d8}.dark .card{background:#122b40;border-color:#29465b}.dark .card p{color:#c3d0d8}.tag{display:inline-block;background:var(--cyan);color:#19516b;padding:4px 9px;border-radius:20px;font-size:.75rem;margin:3px}
+.publist{display:grid;gap:12px;margin-top:28px}.pub{display:grid;grid-template-columns:60px 1fr;gap:15px;background:white;border:1px solid var(--line);border-radius:12px;padding:18px}.year{font-weight:800;color:var(--blue)}.pub h3{margin:0}.pub p{margin:7px 0 0}.timeline{border-left:2px solid var(--line);padding-left:24px;display:grid;gap:22px;margin-top:28px}.timeline p{color:var(--muted);margin:4px 0}.contact{background:#e8f2f6}.footer{background:#071522;color:#c0ccd4;padding:25px 0;font-size:.85rem}
+@media(max-width:760px){.links{display:none}.hero-grid{grid-template-columns:1fr}.portrait{height:370px;width:290px}.grid{grid-template-columns:1fr}.pub{grid-template-columns:1fr;gap:4px}section{padding:58px 0}}
+</style></head>
 <body>
-<header><div class="wrap"><nav>
-<a class="brand" href="#home">Ipshita <span>Bhasi</span></a>
-<div class="navlinks">
-<a href="#about">About</a><a href="#research">Research</a><a href="#methods">Methods</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#cv">CV</a><a href="#contact">Contact</a>
-</div>
-<button class="menu" aria-label="Menu" onclick="toggleMenu()">☰</button>
-</nav></div></header>
-
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid">
-<div>
-<div class="kicker">Atmospheric Science • Tropical Cyclones • North Indian Ocean</div>
-<h1>Researching how tropical cyclones move, intensify, and interact with the ocean.</h1>
-<p class="hero-copy">A research portfolio centred on tropical cyclone dynamics, steering flow, recurvature, lifespan variability, rapid intensification, and atmosphere–ocean interactions across the Bay of Bengal and Arabian Sea.</p>
-<div class="actions">
-<a class="btn primary" href="#research">Explore research</a>
-<a class="btn" href="#cv">Professional CV</a>
-</div>
-</div>
-<div class="hero-visual"><div class="portrait-frame"><img src="assets/ipshita-bhasi.webp" alt="Portrait of Ipshita Bhasi"></div><div class="hero-note">Atmospheric Science • Research Portfolio</div></div>
-</div></section>
-
-<section id="about"><div class="wrap">
-<div class="section-head"><div class="kicker">About the research</div><h2>From large-scale environment to cyclone-scale processes.</h2><p>The research combines observations, reanalysis, ocean products, diagnostics and numerical modelling to move from climatological patterns toward physical explanation.</p></div>
-<div class="about-grid">
-<div>
-<p class="lead">The central scientific interest is understanding why tropical cyclones within the North Indian Ocean exhibit large differences in intensity evolution, lifespan, translation, recurvature and upper-ocean response.</p>
-<div class="stat-grid">
-<div class="stat"><strong>North Indian Ocean</strong><span>Primary study region</span></div>
-<div class="stat"><strong>1980–2023</strong><span>Core TC climatology</span></div>
-<div class="stat"><strong>WRF</strong><span>Process-based modelling</span></div>
-</div>
-</div>
-<div class="panel"><div class="index">RESEARCH PROFILE</div><h3>Observation-led, process-oriented</h3><p style="color:var(--muted);margin-top:10px">Composite analyses establish robust basin and lifecycle contrasts; case studies and numerical experiments are then used to diagnose mechanisms and sensitivity.</p><div class="tags"><span class="tag">Tropical Cyclones</span><span class="tag">Atmospheric Dynamics</span><span class="tag">Ocean–Atmosphere</span><span class="tag">Climate Variability</span><span class="tag">Numerical Modelling</span></div></div>
-</div>
-</div></section>
-
-<section id="research" class="dark"><div class="wrap">
-<div class="section-head"><div class="kicker">Research themes</div><h2>Questions that shape the work.</h2><p>These themes are designed to connect directly to papers, figures, datasets and future project pages.</p></div>
-<div class="research-grid">
-<article class="panel research-card"><div class="index">01</div><h3>TC Lifespan Variability</h3><p>Comparing short-, moderate-, and long-lived tropical cyclones across the Bay of Bengal and Arabian Sea, with emphasis on dynamic and thermodynamic evolution.</p><div class="tags"><span class="tag">IBTrACS</span><span class="tag">Composites</span><span class="tag">IMDAA</span></div></article>
-<article class="panel research-card"><div class="index">02</div><h3>Rapid Intensification</h3><p>Diagnosing the environmental and oceanic controls that distinguish rapidly intensifying and non-rapidly intensifying cyclones.</p><div class="tags"><span class="tag">GPI</span><span class="tag">VWS</span><span class="tag">TCHP</span></div></article>
-<article class="panel research-card"><div class="index">03</div><h3>Steering & Cyclone Motion</h3><p>Quantifying the relationship between environmental steering flow and observed cyclone translation, including seasonal and track-class dependence.</p><div class="tags"><span class="tag">Deep-layer mean flow</span><span class="tag">Motion</span><span class="tag">Track classes</span></div></article>
-<article class="panel research-card"><div class="index">04</div><h3>Recurvature Pathways</h3><p>Examining how deep-layer flow, geopotential-height structure and ridge–trough configurations influence recurving versus non-recurving trajectories.</p><div class="tags"><span class="tag">DLM</span><span class="tag">Ridge structure</span></div></article>
-<article class="panel research-card"><div class="index">05</div><h3>Upper-Ocean Response</h3><p>Investigating SST, salinity, SSH, mixed-layer depth and tropical cyclone heat potential responses associated with cyclone passage.</p><div class="tags"><span class="tag">SST</span><span class="tag">SSS</span><span class="tag">MLD</span></div></article>
-<article class="panel research-card"><div class="index">06</div><h3>Numerical Modelling</h3><p>Using WRF and data-assimilation experiments to examine cyclone structure, intensity evolution and the processes that control predictability.</p><div class="tags"><span class="tag">WRF/WPS</span><span class="tag">DA</span><span class="tag">Case studies</span></div></article>
+<header><nav class="wrap"><a class="brand" href="#top">Ipshita <span>Bhasi</span></a><div class="links"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#cv">CV</a><a href="#contact">Contact</a></div></nav></header>
+<main id="top">
+<div class="hero"><div class="wrap hero-grid"><div><div class="eyebrow">Atmospheric Science · Climate · Ocean–Atmosphere Interaction</div><h1>Understanding tropical cyclones and the environments that shape them.</h1><p class="intro">Doctoral research student in atmospheric science investigating tropical cyclone variability, atmospheric dynamics, climate influences and upper-ocean response, with a primary focus on the North Indian Ocean.</p><a class="btn" href="#research">Explore research</a><a class="btn alt" href="Ipshita_Bhasi_CV_V1.pdf">Download CV</a></div><img class="portrait" src="assets/ipshita-bhasi.webp" alt="Portrait of Ipshita Bhasi"></div></div>
+<section id="about"><div class="wrap"><div class="eyebrow">Profile</div><h2>Research across atmosphere, ocean and climate.</h2><p class="sub">My work combines observational datasets, reanalysis, satellite products, statistical diagnostics and numerical modelling to investigate tropical cyclone behaviour across the Bay of Bengal, Arabian Sea and wider North Indian Ocean.</p><div class="grid"><article class="card"><h3>Research experience</h3><p>Doctoral Research Student, National Institute of Technology Rourkela. Pre-Ph.D. synopsis completed.</p></article><article class="card"><h3>Research approach</h3><p>Composite, statistical, spatial and case-study analyses, supported by WRF simulations and data-assimilation experiments.</p></article><article class="card"><h3>Scientific interests</h3><p>Tropical meteorology, atmospheric and ocean sciences, weather and climate research, numerical weather prediction and extreme events.</p></article></div></div></section>
+<section class="dark" id="research"><div class="wrap"><div class="eyebrow">Research themes</div><h2>Questions that guide my work.</h2><div class="grid">
+<article class="card"><h3>TC lifespan variability</h3><p>Classifying short-, moderate- and long-lived cyclones and examining their dynamic and thermodynamic evolution.</p><span class="tag">IBTrACS</span><span class="tag">IMD best track</span></article>
+<article class="card"><h3>Rapid intensification</h3><p>Investigating atmospheric and oceanic conditions associated with rapid and non-rapid intensification.</p><span class="tag">VWS</span><span class="tag">TCHP</span></article>
+<article class="card"><h3>Steering and recurvature</h3><p>Analysing cyclone translation, deep-layer steering flow, large-scale circulation and recurving pathways.</p><span class="tag">DLM flow</span><span class="tag">Geopotential height</span></article>
+<article class="card"><h3>Upper-ocean response</h3><p>Quantifying cyclone-associated changes in SST, SSS, SSH, mixed-layer depth and tropical cyclone heat potential.</p><span class="tag">CMEMS</span><span class="tag">MLD</span></article>
+<article class="card"><h3>Climate variability</h3><p>Exploring connections between tropical cyclones and large-scale modes including ENSO, MJO and IOD.</p><span class="tag">ENSO</span><span class="tag">MJO</span><span class="tag">IOD</span></article>
+<article class="card"><h3>Numerical modelling</h3><p>Using WRF/WPS and data assimilation to study cyclone structure, intensity evolution and predictability.</p><span class="tag">WRF</span><span class="tag">3DVAR</span></article>
 </div></div></section>
-
-<section id="methods"><div class="wrap">
-<div class="section-head"><div class="kicker">Methods & datasets</div><h2>A multi-dataset scientific workflow.</h2><p>Different data streams are combined so that the same physical question can be approached from climatology, diagnostics and controlled simulation.</p></div>
-<div class="workflow">
-<div class="timeline">
-<div class="titem"><div class="mini">01 — Best track & observations</div><h3>Track, intensity and precipitation evolution</h3><p>IBTrACS, IMD best-track information and GPM precipitation provide the observational backbone for lifecycle and motion analysis.</p></div>
-<div class="titem"><div class="mini">02 — Atmospheric reanalysis</div><h3>Environmental structure</h3><p>ERA5 and IMDAA support analyses of wind shear, geopotential height, thermodynamic structure, genesis-potential metrics and steering flow.</p></div>
-<div class="titem"><div class="mini">03 — Ocean products</div><h3>Upper-ocean state and response</h3><p>CMEMS and related products are used for SST, SSS, SSH, mixed-layer depth and tropical cyclone heat-potential diagnostics.</p></div>
-<div class="titem"><div class="mini">04 — Numerical modelling</div><h3>Process and sensitivity experiments</h3><p>WRF/WPS simulations and data-assimilation experiments provide a controlled framework for examining cyclone structure and intensity changes.</p></div>
-</div>
-<div class="panel"><div class="index">SCIENTIFIC TOOLKIT</div><h3 style="margin-top:10px">Computational methods</h3><div class="tags"><span class="tag">Python</span><span class="tag">xarray</span><span class="tag">NumPy</span><span class="tag">Pandas</span><span class="tag">Matplotlib</span><span class="tag">Cartopy</span><span class="tag">NetCDF</span><span class="tag">WRF</span><span class="tag">ERA5</span><span class="tag">IMDAA</span><span class="tag">CMEMS</span><span class="tag">IBTrACS</span></div></div>
+<section id="methods"><div class="wrap"><div class="eyebrow">Methods and datasets</div><h2>A multi-dataset workflow.</h2><p class="sub">Best-track observations, satellite products, atmospheric reanalysis and ocean datasets are integrated with numerical simulations.</p><div class="grid"><article class="card"><h3>Atmospheric and track data</h3><p>IMD best track, IBTrACS, ERA5 and IMDAA for cyclone tracks, intensity and environmental diagnostics.</p></article><article class="card"><h3>Ocean and precipitation</h3><p>CMEMS ocean products, SST, SSS, SSH, MLD, TCHP and GPM IMERG precipitation.</p></article><article class="card"><h3>Computational tools</h3><p>Python, Fortran, C/C++, MATLAB, xarray, NumPy, Pandas, Matplotlib, Cartopy, NetCDF, WRF and WPS.</p></article></div></div></section>
+<section id="publications"><div class="wrap"><div class="eyebrow">Research output</div><h2>Publications.</h2><p class="sub">Published work, accepted contributions and manuscripts under review. DOI links are provided where listed in the CV.</p><div class="publist">
+<article class="pub"><div class="year">2026</div><div><h3>A study on the evolutionary dynamics of North Indian Ocean tropical cyclones with varying lifespans</h3><p>Bhasi, I. and Panda, J. (2026). <em>Theoretical and Applied Climatology</em>, 157(10), Article 689, 1–27. <a href="https://doi.org/10.1007/s00704-026-06629-6">DOI: 10.1007/s00704-026-06629-6</a></p></div></article>
+<article class="pub"><div class="year">2027</div><div><h3>A study on aerosol re-distribution and impacts on intensity, structure, and rainfall during selected Bay of Bengal tropical cyclones</h3><p>Sarkar, A., Panda, J., Bhasi, I. and Islam, S. (2027). <strong>Under review.</strong></p></div></article>
+<article class="pub"><div class="year">2027</div><div><h3>Unravelling Distinctive Dynamic and Thermodynamic Features of Arabian Sea Tropical Cyclones through Numerical Simulations</h3><p>Bhasi, I., Panda, J., Routray, A., Kumar, S. and Tom, G. (2027). <strong>Under review.</strong></p></div></article>
+<article class="pub"><div class="year">2025</div><div><h3>Dynamic and thermodynamic characteristics of the Bay of Bengal cyclones during 2001–20 and impact of scatterometer winds through composite analysis</h3><p>Bhasi, I., Panda, J., Kumar, S., Paul, D. and Routray, A. (2025). <em>Dynamics of Atmospheres and Oceans</em>, 101564. <a href="https://doi.org/10.1016/j.dynatmoce.2025.101564">DOI</a></p></div></article>
+<article class="pub"><div class="year">2025</div><div><h3>Assessing IOD, ENSO, and MJO effects in governing the cyclonic disturbances contributed rainfall variability over India during 1980–2021</h3><p>Panda, J., Tom, G., Singh, K., Paul, D. and Bhasi, I. (2025). <em>Journal of Earth System Science</em>, 134(4), 231. <a href="https://doi.org/10.1007/s12040-025-02689-w">DOI</a></p></div></article>
+<article class="pub"><div class="year">2025</div><div><h3>A numerical modeling study on highly intensified tropical cyclones of North Indian Ocean using MPAS-A</h3><p>Paul, D., Panda, J., Bhasi, I. and Routray, A. (2025). <em>Natural Hazards</em>, 1–29. <a href="https://doi.org/10.1007/s11069-025-07392-z">DOI</a></p></div></article>
+<article class="pub"><div class="year">2025</div><div><h3>Severe storms in changing climate scenario with a distinctive emphasis on South Asia and India</h3><p>Panda, J., Paul, D., Sarkar, A., Mukherjee, A., Bhasi, I. et al. (2025). In <em>Severe Storms: Anatomy, Early Warning Systems and Aftermath in Changing Climate Scenarios</em>, 563–606. Springer Nature Singapore. <a href="https://doi.org/10.1007/978-981-97-7075-5_22">DOI</a></p></div></article>
+<article class="pub"><div class="year">2025</div><div><h3>Natural Hazards in the Coastal Zones of India, Associated Vulnerability and Risk Assessment</h3><p>Panda, J., Tom, G., Mukherjee, A., Bhasi, I. and Roy, D. (2025). In <em>Monitoring Coastal Marine Ecosystems under Climate Change</em>. Springer Nature. <strong>Accepted for publication.</strong></p></div></article>
+<article class="pub"><div class="year">2024</div><div><h3>A study on radial characteristics of North Indian Ocean tropical cyclones and associated energy indices through numerical modeling</h3><p>Kumar, S., Panda, J., Paul, D. and Bhasi, I. (2024). <em>Atmospheric Research</em>, 309, 107587. <a href="https://doi.org/10.1016/j.atmosres.2024.107587">DOI</a></p></div></article>
+<article class="pub"><div class="year">2026</div><div><h3>A Quantitative Analysis of the Compound Hazards over Indian Region due to Co-occurring Rainfall and Wind During Landfalling Cyclones</h3><p>Tom, G., Panda, J., Bhasi, I., Roy, D. and Mukherjee, A. (2026). <strong>Under review.</strong></p></div></article>
 </div></div></section>
-
-<section id="publications"><div class="wrap">
-<div class="section-head"><div class="kicker">Publications</div><h2>Selected research output.</h2><p>Publication records will be added here with complete author lists, journal details and DOI links once the final citation metadata is supplied.</p></div>
-<div class="pub-list">
-<article class="pub"><div class="pub-year">2026</div><div><h3>A study on the evolutionary dynamics of North Indian Ocean tropical cyclones with varying lifespans</h3><p>Bhasi, I. and Panda, J. (2026). <em>Theoretical and Applied Climatology</em>, 157(10), Article 689, 1–27. <a href="https://doi.org/10.1007/s00704-026-06629-6" target="_blank" rel="noopener">https://doi.org/10.1007/s00704-026-06629-6</a></p></div></article>
-<article class="pub"><div class="pub-year">2027</div><div><h3>A study on aerosol re-distribution and impacts on intensity, structure, and rainfall during selected Bay of Bengal tropical cyclones</h3><p>Sarkar, A., Panda, J., Bhasi, I. and Islam, S. (2027). <strong>Under review.</strong></p></div></article>
-<article class="pub"><div class="pub-year">2027</div><div><h3>Unravelling distinctive dynamic and thermodynamic features of Arabian Sea tropical cyclones through numerical simulations</h3><p>Bhasi, I., Panda, J., Routray, A., Kumar, S. and Tom, G. (2027). <strong>Under review.</strong></p></div></article>
-<article class="pub"><div class="pub-year">2025</div><div><h3>Dynamic and thermodynamic characteristics of the Bay of Bengal cyclones during 2001–20 and impact of scatterometer winds through composite analysis</h3><p>Bhasi, I., Panda, J., Kumar, S., Paul, D. and Routray, A. (2025). <em>Dynamics of Atmospheres and Oceans</em>, 101564. <a href="https://doi.org/10.1016/j.dynatmoce.2025.101564" target="_blank" rel="noopener">DOI</a></p></div></article>
-<article class="pub"><div class="pub-year">2025</div><div><h3>Assessing IOD, ENSO, and MJO effects in governing the cyclonic disturbances contributed rainfall variability over India during 1980–2021</h3><p>Panda, J., Tom, G., Singh, K., Paul, D. and Bhasi, I. (2025). <em>Journal of Earth System Science</em>, 134(4), 231. <a href="https://doi.org/10.1007/s12040-025-02689-w" target="_blank" rel="noopener">DOI</a></p></div></article>
-<article class="pub"><div class="pub-year">2025</div><div><h3>A numerical modeling study on highly intensified tropical cyclones of North Indian Ocean using MPAS-A</h3><p>Paul, D., Panda, J., Bhasi, I. and Routray, A. (2025). <em>Natural Hazards</em>, 1–29. <a href="https://doi.org/10.1007/s11069-025-07392-z" target="_blank" rel="noopener">DOI</a></p></div></article>
-<article class="pub"><div class="pub-year">2025</div><div><h3>Severe storms in changing climate scenario with a distinctive emphasis on South Asia and India</h3><p>Panda, J., Paul, D., Sarkar, A., Mukherjee, A., Bhasi, I. et al. (2025). In <em>Severe Storms: Anatomy, Early Warning Systems and Aftermath in Changing Climate Scenarios</em>, 563–606. Springer Nature Singapore. <a href="https://doi.org/10.1007/978-981-97-7075-5_22" target="_blank" rel="noopener">DOI</a></p></div></article>
-<article class="pub"><div class="pub-year">2025</div><div><h3>Natural hazards in the coastal zones of India, associated vulnerability and risk assessment</h3><p>Panda, J., Tom, G., Mukherjee, A., Bhasi, I. and Roy, D. (2025). In <em>Monitoring Coastal Marine Ecosystems under Climate Change</em>. Springer Nature. <strong>Accepted for publication.</strong></p></div></article>
-<article class="pub"><div class="pub-year">2024</div><div><h3>A study on radial characteristics of North Indian Ocean tropical cyclones and associated energy indices through numerical modeling</h3><p>Kumar, S., Panda, J., Paul, D. and Bhasi, I. (2024). <em>Atmospheric Research</em>, 309, 107587. <a href="https://doi.org/10.1016/j.atmosres.2024.107587" target="_blank" rel="noopener">DOI</a></p></div></article>
-<article class="pub"><div class="pub-year">2026</div><div><h3>A quantitative analysis of the compound hazards over Indian region due to co-occurring rainfall and wind during landfalling cyclones</h3><p>Tom, G., Panda, J., Bhasi, I., Roy, D. and Mukherjee, A. (2026). <strong>Under review.</strong></p></div></article>
-</div>
-<div class="notice">Journal articles and book chapters are listed alongside manuscripts under review and accepted work, with their status identified separately.</div>
-</div></section>
-
-<section id="education"><div class="wrap">
-<div class="section-head"><div class="kicker">Academic background</div><h2>Education & training.</h2><p>Academic qualifications supporting research across atmospheric science, space science and physics.</p></div>
-<div class="timeline">
-<div class="titem"><div class="mini">Present</div><h3>PhD / Doctoral Research</h3><p>National Institute of Technology Rourkela · Pre-Ph.D. synopsis completed</p></div>
-<div class="titem"><div class="mini">2021</div><h3>M.Tech. Atmospheric Science</h3><p>Cochin University of Science and Technology</p></div>
-<div class="titem"><div class="mini">2018</div><h3>M.Sc. Space Science and Technology</h3><p>St. Albert’s College, Mahatma Gandhi University</p></div>
-<div class="titem"><div class="mini">2016</div><h3>B.Sc. Physics</h3><p>University of Delhi</p></div>
-</div></div></section><section id="cv"><div class="wrap">
-<div class="profile-grid">
-<div><div class="kicker">Professional CV</div><h2>A compact research profile.</h2><p style="color:var(--muted);margin:18px 0 25px">The homepage presents the research identity first; the downloadable CV can carry the full education, appointments, publications, presentations and service record.</p><div class="actions"><a class="btn primary" href="Ipshita_Bhasi_CV_V1.pdf" target="_blank" rel="noopener">Download full CV (PDF)</a><a class="btn" href="#contact">Contact</a></div></div>
-<div class="cvbox"><h3>Research snapshot</h3><ul>
-<li><strong>Field:</strong> Atmospheric & Ocean Sciences</li>
-<li><strong>Core problem:</strong> Tropical cyclone behaviour in the North Indian Ocean</li>
-<li><strong>Primary basins:</strong> Bay of Bengal & Arabian Sea</li>
-<li><strong>Methods:</strong> Composite analysis, environmental diagnostics, statistical analysis, numerical modelling</li>
-<li><strong>Modelling:</strong> WRF / WPS and data-assimilation experiments</li>
-<li><strong>Data:</strong> ERA5, IMDAA, IBTrACS, CMEMS, GPM and related products</li>
-</ul></div>
+<section id="education"><div class="wrap"><div class="eyebrow">Academic background</div><h2>Education.</h2><div class="timeline">
+<div><h3>PhD / Doctoral Research</h3><p>National Institute of Technology Rourkela · Present · Pre-Ph.D. synopsis completed</p></div>
+<div><h3>M.Tech. Atmospheric Science</h3><p>Cochin University of Science and Technology · 2021</p></div>
+<div><h3>M.Sc. Space Science and Technology</h3><p>St. Albert’s College, MG University · 2018</p></div>
+<div><h3>B.Sc. Physics</h3><p>University of Delhi · 2016</p></div>
 </div></div></section>
-
-<section id="contact" class="contact"><div class="wrap">
-<div class="contact-grid">
-<div><div class="kicker">Contact & profiles</div><h2>Connect through the research.</h2><p style="color:var(--muted);max-width:720px">Add the final institutional email and profile URLs here. The buttons below are intentionally ready for Google Scholar, ORCID, GitHub and LinkedIn.</p></div>
-<div class="socials"><a class="btn primary" href="mailto:ipshitabhasi@gmail.com">Email</a><a class="btn" href="https://github.com/ipshita321" target="_blank" rel="noopener">GitHub</a></div>
-</div></div></section>
-</main>
-<footer><div class="wrap foot"><span>© 2026 Ipshita Bhasi</span><span>Atmospheric Science • Tropical Cyclones • North Indian Ocean</span></div></footer>
-
-<script>
-function toggleMenu(){
-  const links=document.querySelector('.navlinks');
-  if(links.dataset.open==='1'){links.dataset.open='0';links.removeAttribute('style');return}
-  links.dataset.open='1';links.style.display='flex';links.style.flexDirection='column';links.style.position='absolute';links.style.top='72px';links.style.right='14px';links.style.background='#fff';links.style.padding='16px';links.style.border='1px solid #d9e3e9';links.style.borderRadius='12px';links.style.boxShadow='0 15px 30px rgba(10,23,38,.10)';
-}
-
-</script>
-</body>
-</html>
+<section id="cv"><div class="wrap"><div class="eyebrow">Curriculum vitae</div><h2>Full academic profile.</h2><p class="sub">Download the complete CV for research experience, publications, conference contributions, projects and technical skills.</p><a class="btn" href="Ipshita_Bhasi_CV_V1.pdf">Download CV (PDF)</a></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Contact</div><h2>Get in touch.</h2><p class="sub">For research collaboration and academic correspondence.</p><a class="btn" href="mailto:ipshitabhasi@gmail.com">ipshitabhasi@gmail.com</a> <a class="btn alt" href="https://github.com/ipshita321" target="_blank" rel="noopener">GitHub</a></div></section>
+</main><div class="footer"><div class="wrap">© 2026 Ipshita Bhasi · Atmospheric Science · North Indian Ocean</div></div>
+</body></html>
